@@ -15,6 +15,7 @@ A classic two-player Tic Tac Toe game built using HTML, CSS, and JavaScript.
 
 ## Live Demo
 (Will be added using GitHub Pages)
+https://vikm3m-sudo.github.io/tic-tac-toe-game/
 
 ## Author
 Vikram Singh
